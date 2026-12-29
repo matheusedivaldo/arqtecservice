@@ -10,7 +10,6 @@ const PHONE_LINK = 'tel:+5511981200957';
 const WHATSAPP_MESSAGE = 'Olá! Vi o anúncio e quero um orçamento de ar-condicionado.';
 const WHATSAPP_URL = `https://wa.me/5511981200957?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
-// Fotos reaproveitadas do portfólio (src/data/gallery.json).
 const PHOTO_TITLES = ['Climatização Split', 'Instalações de Ar'];
 const photos = PHOTO_TITLES
     .map((title) => galleryData.find((item) => item.title === title))
@@ -18,7 +17,6 @@ const photos = PHOTO_TITLES
 
 const getGalleryImage = (name) => new URL(`../assets/gallery/${name}`, import.meta.url).href;
 
-// Eventos do Google tag (gtag já carregado em index.html). Sem gtag, não faz nada.
 const track = (eventName, location) => {
     if (typeof window.gtag === 'function') {
         window.gtag('event', eventName, {
@@ -46,7 +44,6 @@ const faqItems = [
     ...data.faq,
 ];
 
-// Evita quebrar "Ar-Condicionado" no hífen em telas estreitas (o texto do título não muda).
 const heroTitleParts = data.hero.title.split(/(Ar-Condicionado)/);
 
 const ArCondicionado = () => {
@@ -56,7 +53,6 @@ const ArCondicionado = () => {
         path: '/ar-condicionado',
     });
 
-    // Reserva espaço no fim da página (mobile) para a barra fixa não cobrir o rodapé.
     useEffect(() => {
         document.body.classList.add('hasStickyCta');
         return () => document.body.classList.remove('hasStickyCta');
@@ -213,7 +209,6 @@ const ArCondicionado = () => {
                 </div>
             </section>
 
-            {/* Botão fixo desta página: substitui o flutuante genérico (ver Layout.jsx). */}
             <div className={styles.sticky}>
                 <a
                     href={WHATSAPP_URL}

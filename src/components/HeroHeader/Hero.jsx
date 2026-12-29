@@ -19,7 +19,6 @@ const Hero = () => {
         <section className={styles.wrapper} id="home">
             <div className={styles.hero}>
                 <div className={styles.imageLayer}>
-                    {/* <picture>: o navegador baixa só o banner do tamanho da tela (antes baixava os dois). */}
                     <picture className={styles.picture}>
                         <source media="(max-width: 600px)" srcSet={bannerMobile} />
                         <img src={bannerDesktop} className={styles.bgImage} alt="Instalações elétricas e automação Arqtecservice" fetchPriority="high" decoding="async" />

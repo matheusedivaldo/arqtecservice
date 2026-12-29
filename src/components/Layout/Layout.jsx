@@ -12,7 +12,6 @@ const Layout = () => {
         window.scrollTo(0, 0);
     }, [pathname]);
 
-    // /ar-condicionado tem seu próprio botão fixo de WhatsApp (mensagem do anúncio + eventos).
     const hasOwnWhatsApp = pathname === '/ar-condicionado';
 
     return (
@@ -20,7 +19,6 @@ const Layout = () => {
             <Navbar />
 
             <main>
-                {/* Enquanto a página carrega, reserva a altura da tela para o rodapé não "pular" */}
                 <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
                     <Outlet />
                 </Suspense>

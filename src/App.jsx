@@ -5,8 +5,6 @@ import './index.css';
 
 import Layout from './components/Layout/Layout';
 
-// Cada página vira um arquivo JS separado: o visitante baixa só o que vai usar
-// (ex.: quem chega pelo anúncio em /ar-condicionado não baixa o carrossel da home).
 const loadHome = () => import('./pages/Home');
 const loadSobre = () => import('./pages/Sobre');
 const loadServicos = () => import('./pages/Servicos');
@@ -22,7 +20,6 @@ const Contato = lazy(loadContato);
 const ArCondicionado = lazy(loadArCondicionado);
 
 function App() {
-  // Com o navegador ocioso, já deixa as outras páginas no cache: a navegação fica instantânea.
   useEffect(() => {
     const prefetch = () => {
       [loadHome, loadSobre, loadServicos, loadGaleria, loadContato, loadArCondicionado].forEach((load) => load());
