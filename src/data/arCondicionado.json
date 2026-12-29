@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Instalação e Manutenção de Ar-Condicionado em Osasco | Arqtecservice",
+    "description": "Instalação, manutenção, limpeza e carga de gás de ar-condicionado em Osasco e Grande São Paulo. Peça seu orçamento pelo WhatsApp."
+  },
+  "hero": {
+    "title": "Instalação e Manutenção de Ar-Condicionado em Osasco e Grande São Paulo",
+    "subtitle": "Fale direto com a gente no WhatsApp e peça seu orçamento."
+  },
+  "services": [
+    { "id": 1, "title": "Instalação", "description": "Instalação do seu ar-condicionado." },
+    { "id": 2, "title": "Manutenção", "description": "Manutenção para manter o aparelho funcionando." },
+    { "id": 3, "title": "Limpeza", "description": "Limpeza do aparelho." },
+    { "id": 4, "title": "Carga de gás", "description": "Reposição de gás do ar-condicionado." }
+  ],
+  "steps": [
+    { "id": 1, "title": "Chame no WhatsApp", "description": "Conte o que você precisa: instalação, manutenção, limpeza ou carga de gás." },
+    { "id": 2, "title": "Receba o orçamento", "description": "Você recebe o orçamento para avaliar." },
+    { "id": 3, "title": "Agende a visita", "description": "Combinamos o dia e o horário da visita." }
+  ],
+  "area": {
+    "title": "Região atendida",
+    "text": "Atendemos Osasco e Grande São Paulo."
+  },
+  "faq": [
+    {
+      "id": 1,
+      "question": "Como peço um orçamento?",
+      "answer": "É só chamar no WhatsApp, no 11 98120-0957. Você conta o que precisa e recebe o orçamento."
+    },
+    {
+      "id": 2,
+      "question": "Quanto custa?",
+      "answer": "O valor depende do serviço e do seu aparelho. Chame no WhatsApp para receber o orçamento."
+    },
+    {
+      "id": 3,
+      "question": "Quais regiões vocês atendem?",
+      "answer": "Osasco e Grande São Paulo."
+    },
+    {
+      "id": 4,
+      "question": "Posso ligar em vez de usar o WhatsApp?",
+      "answer": "Pode. O telefone é o mesmo do WhatsApp: 11 98120-0957."
+    },
+    {
+      "id": 5,
+      "question": "Como funciona o atendimento?",
+      "answer": "Você chama no WhatsApp, recebe o orçamento e agenda a visita."
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import styles from './HeroHeader.module.css';
-import bannerDesktop from '../../assets/banners/banner-desktop.jpg';
-import bannerMobile from '../../assets/banners/banner-mobile.jpg';
+import bannerDesktop from '../../assets/banners/banner-desktop.webp';
+import bannerMobile from '../../assets/banners/banner-mobile.webp';
 
 const Hero = () => {
     const whatsappUrl = "https://wa.me/5511981200957?text=Olá, vim através do site e gostaria de um orçamento.";
@@ -19,8 +19,11 @@ const Hero = () => {
         <section className={styles.wrapper} id="home">
             <div className={styles.hero}>
                 <div className={styles.imageLayer}>
-                    <img src={bannerDesktop} className={`${styles.bgImage} ${styles.desktopBanner}`} alt="Instalações elétricas e automação Arqtecservice" fetchPriority="high" />
-                    <img src={bannerMobile} className={`${styles.bgImage} ${styles.mobileBanner}`} alt="Instalações elétricas e automação Arqtecservice" fetchPriority="high" />
+                    {/* <picture>: o navegador baixa só o banner do tamanho da tela (antes baixava os dois). */}
+                    <picture className={styles.picture}>
+                        <source media="(max-width: 600px)" srcSet={bannerMobile} />
+                        <img src={bannerDesktop} className={styles.bgImage} alt="Instalações elétricas e automação Arqtecservice" fetchPriority="high" decoding="async" />
+                    </picture>
                     <div className={styles.overlay} />
                     <div className={styles.scanlines} />
                 </div>

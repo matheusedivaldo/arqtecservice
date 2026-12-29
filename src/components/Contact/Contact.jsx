@@ -127,6 +127,7 @@ const Contact = () => {
                                     <option value="Automação Residencial">Automação Residencial</option>
                                     <option value="Controle de Acesso">Controle de Acesso</option>
                                     <option value="Câmeras / CFTV">Câmeras / CFTV</option>
+                                    <option value="Ar-condicionado">Ar-condicionado</option>
                                     <option value="Infraestrutura Industrial">Infraestrutura Industrial</option>
                                     <option value="Outros">Outros</option>
                                 </select>

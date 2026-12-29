@@ -44,6 +44,7 @@ const Footer = () => {
                             <li><span><FaChevronRight /> Controle de Acesso</span></li>
                             <li><span><FaChevronRight /> CFTV e Monitoramento</span></li>
                             <li><span><FaChevronRight /> Infraestrutura Civil</span></li>
+                            <li><Link to="/ar-condicionado"><FaChevronRight /> Ar-condicionado</Link></li>
                         </ul>
                     </div>
 

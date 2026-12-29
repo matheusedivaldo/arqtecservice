@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import styles from './Solutions.module.css';
 import servicesData from '../../data/services.json';
+import { Link } from 'react-router-dom';
 import { FaSearch, FaArrowRight } from 'react-icons/fa';
 
 const Solutions = () => {
@@ -67,14 +68,20 @@ const Solutions = () => {
                             <div className={styles.info}>
                                 <h3 className={styles.cardTitle}>{service.title}</h3>
                                 <p className={styles.cardText}>{service.description}</p>
-                                <a
-                                    href={generateWhatsAppUrl(service.title)}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className={styles.btnAction}
-                                >
-                                    Consultar Agora <FaArrowRight />
-                                </a>
+                                {service.page ? (
+                                    <Link to={service.page} className={styles.btnAction}>
+                                        Ver Detalhes <FaArrowRight />
+                                    </Link>
+                                ) : (
+                                    <a
+                                        href={generateWhatsAppUrl(service.title)}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        className={styles.btnAction}
+                                    >
+                                        Consultar Agora <FaArrowRight />
+                                    </a>
+                                )}
                             </div>
                         </div>
                     ))}

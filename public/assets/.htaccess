@@ -1,0 +1,4 @@
+# Arquivos de /assets têm hash no nome (mudam quando o conteúdo muda), então o navegador pode guardá-los por 1 ano.
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

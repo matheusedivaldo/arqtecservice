@@ -1,8 +1,8 @@
 [
-  { "id": 1, "name": "Rosset", "image": "01.png" },
-  { "id": 2, "name": "Worley", "image": "02.png" },
-  { "id": 3, "name": "MCK4", "image": "03.png" },
-  { "id": 4, "name": "Grupo IA", "image": "04.png" },
-  { "id": 5, "name": "OFAG", "image": "05.png" },
-  { "id": 6, "name": "TML Auto Peças", "image": "06.png" }
+  { "id": 1, "name": "Rosset", "image": "01.webp" },
+  { "id": 2, "name": "Worley", "image": "02.webp" },
+  { "id": 3, "name": "MCK4", "image": "03.webp" },
+  { "id": 4, "name": "Grupo IA", "image": "04.webp" },
+  { "id": 5, "name": "OFAG", "image": "05.webp" },
+  { "id": 6, "name": "TML Auto Peças", "image": "06.webp" }
 ]
