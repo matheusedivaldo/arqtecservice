@@ -46,7 +46,7 @@ const Navbar = () => {
                         <a href="mailto:contato.arqtecservice@gmail.com" className={styles.topLink}>
                             <FaEnvelope /> contato.arqtecservice@gmail.com
                         </a>
-                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.topLink}>
+                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.topLink} onClick={handleConversion}>
                             <FaPhoneAlt /> 11 98120-0957
                         </a>
                     </div>
@@ -54,7 +54,7 @@ const Navbar = () => {
                         <a href="https://www.instagram.com/arqtecservice_/" target="_blank" rel="noreferrer" className={styles.topLink}>
                             <FaInstagram size={14} />
                         </a>
-                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.topLink}>
+                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.topLink} onClick={handleConversion}>
                             <FaWhatsapp size={14} />
                         </a>
                     </div>

@@ -17,12 +17,15 @@ const photos = PHOTO_TITLES
 
 const getGalleryImage = (name) => new URL(`../assets/gallery/${name}`, import.meta.url).href;
 
+const CONVERSION_SEND_TO = 'AW-17993154847/ym-ECIHAkbYcEJ-C54ND';
+
 const track = (eventName, location) => {
     if (typeof window.gtag === 'function') {
         window.gtag('event', eventName, {
             link_location: location,
             page_path: '/ar-condicionado',
         });
+        window.gtag('event', 'conversion', { send_to: CONVERSION_SEND_TO });
     }
 };
 

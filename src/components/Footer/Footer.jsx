@@ -8,6 +8,14 @@ const Footer = () => {
     const currentYear = new Date().getFullYear();
     const whatsappUrl = "https://wa.me/5511981200957?text=Olá, vim através do site e gostaria de um orçamento.";
 
+    const handleConversion = () => {
+        if (window.gtag) {
+            window.gtag('event', 'conversion', {
+                send_to: 'AW-17993154847/ym-ECIHAkbYcEJ-C54ND'
+            });
+        }
+    };
+
     return (
         <footer className={styles.footer}>
             <div className={styles.container}>
@@ -50,7 +58,7 @@ const Footer = () => {
 
                     <div className={styles.contactColumn}>
                         <h3>Atendimento</h3>
-                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.contactItem}>
+                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className={styles.contactItem} onClick={handleConversion}>
                             <FaWhatsapp /> <span>11 98120-0957</span>
                         </a>
                         <a href="mailto:contato.arqtecservice@gmail.com" className={styles.contactItem}>
